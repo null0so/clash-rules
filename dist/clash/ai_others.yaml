@@ -1,5 +1,7 @@
 payload:
   - DOMAIN-SUFFIX,agentclientprotocol.com
+  - DOMAIN-SUFFIX,ai.meta.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
   - DOMAIN-SUFFIX,anythingllm.com
   - DOMAIN-SUFFIX,arena.ai
   - DOMAIN-SUFFIX,artificialanalysis.ai
@@ -52,6 +54,7 @@ payload:
   - DOMAIN-SUFFIX,klingai.com
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,liveperson.net
+  - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lpsnmedia.net
@@ -97,6 +100,7 @@ payload:
   - DOMAIN-SUFFIX,trae.ai
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,typesafe.ai
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,youmind.com

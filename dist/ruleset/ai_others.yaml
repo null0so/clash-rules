@@ -1,5 +1,7 @@
 payload:
   - '+.agentclientprotocol.com'
+  - '+.ai.meta.com'
+  - '+.aidemos.meta.com'
   - '+.anythingllm.com'
   - '+.arena.ai'
   - '+.artificialanalysis.ai'
@@ -52,6 +54,7 @@ payload:
   - '+.klingai.com'
   - '+.langchain.com'
   - '+.liveperson.net'
+  - '+.llama.com'
   - '+.lmstudio.ai'
   - '+.lovart.ai'
   - '+.lpsnmedia.net'
@@ -97,6 +100,7 @@ payload:
   - '+.trae.ai'
   - '+.tripo3d.ai'
   - '+.typesafe.ai'
+  - '+.vibes.ai'
   - '+.x.ai'
   - '+.youmind.ai'
   - '+.youmind.com'
