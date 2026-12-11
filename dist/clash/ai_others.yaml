@@ -87,6 +87,8 @@ payload:
   - DOMAIN-SUFFIX,poecdn.net
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN-SUFFIX,qoder.com
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,runwayml.com
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,spicywriter.com
