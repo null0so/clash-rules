@@ -41,8 +41,13 @@ payload:
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN,ai.google.dev
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,alkalicore-pa.clients.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,appsgenaiserver-pa.clients.google.com
   - DOMAIN,appsgenaiserver-pa.clients6.google.com
   - DOMAIN,appsgenaiserver-pa.googleapis.com
@@ -51,6 +56,7 @@ payload:
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,optimizationguide-pa.googleapis.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-KEYWORD,aiplatform.googleapis.com
   - DOMAIN-KEYWORD,alkalimakersuite

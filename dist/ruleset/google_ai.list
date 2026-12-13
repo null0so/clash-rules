@@ -40,8 +40,13 @@
 +.robinfrontend-pa.googleapis.com
 +.stitch.withgoogle.com
 ai.google.dev
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+antigravity.static.usercontent.goog
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
@@ -50,4 +55,5 @@ geminiweb-pa.clients6.google.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 optimizationguide-pa.googleapis.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
