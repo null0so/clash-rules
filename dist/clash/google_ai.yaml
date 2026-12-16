@@ -16,6 +16,7 @@ payload:
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
   - DOMAIN-SUFFIX,fx.google
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com
