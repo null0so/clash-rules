@@ -51,6 +51,7 @@ payload:
   - DOMAIN-SUFFIX,h2o.ai
   - DOMAIN-SUFFIX,jasper.ai
   - DOMAIN-SUFFIX,kimi.ai
+  - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,klingai.com
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,liveperson.net
