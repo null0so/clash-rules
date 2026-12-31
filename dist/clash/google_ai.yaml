@@ -22,6 +22,7 @@ payload:
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,idx.dev
   - DOMAIN-SUFFIX,idx.google.com
   - DOMAIN-SUFFIX,jules.google
